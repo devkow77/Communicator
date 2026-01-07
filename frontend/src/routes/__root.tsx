@@ -8,9 +8,9 @@ export const Route = createRootRoute({
 function RootComponent() {
   return (
     <React.Fragment>
-      <div>Navbar</div>
+      {/* <div>Navbar</div> */}
       <Outlet />
-      <div>Footer</div>
+      {/* <div>Footer</div> */}
     </React.Fragment>
   );
 }

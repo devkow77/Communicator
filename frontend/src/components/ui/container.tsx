@@ -7,7 +7,9 @@ type ContainerProps = {
 
 const Container = ({ children, className }: ContainerProps) => {
   return (
-    <div className={twMerge("max-w-7xl mx-auto px-6", className)}>
+    <div
+      className={twMerge("relative mx-auto w-full max-w-7xl px-6", className)}
+    >
       {children}
     </div>
   );

@@ -10,3 +10,52 @@ html {
   --color-dark-gray: #111;
   --color-orange: #555;
 }
+
+/* Animacja prawego koła */
+@keyframes floatRight {
+  /* start – prawa strona, niewidoczne */
+  0% {
+    transform: translateX(80%);
+  }
+
+  /* wlot */
+  60% {
+    transform: translateX(-80%);
+  }
+
+  /* reset */
+  100% {
+    transform: translateX(80%);
+  }
+}
+
+/* Animacja lewego koła */
+@keyframes floatLeft {
+  /* start – lewa strona, niewidoczne */
+  0% {
+    transform: translateX(-80%);
+  }
+
+  /* wlot */
+  60% {
+    transform: translateX(80%);
+  }
+
+  /* reset */
+  100% {
+    transform: translateX(-80%);
+  }
+}
+
+/* Klasy animacji */
+.animate-floatRight {
+  animation: floatRight 8s ease-in-out infinite;
+}
+
+.animate-floatLeft {
+  animation: floatLeft 8s ease-in-out infinite;
+}
+
+.animate-circle-style {
+  @apply absolute top-1/2 h-80 w-80 -translate-y-1/2 rounded-full bg-linear-to-r blur-2xl select-none lg:duration-1000;
+}
