@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html {
+  font-family: "Montserrat", "sans-serif";
+}
+
+@theme {
+  --color-black: #000;
+  --color-white: #fff;
+  --color-dark-gray: #111;
+  --color-orange: #555;
+}
